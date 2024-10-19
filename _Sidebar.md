@@ -1,3 +1,5 @@
+- Home
+
 - About this project
 
 - Sprint #1
